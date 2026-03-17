@@ -27,7 +27,12 @@ Everything lives in a single file (`tictactoe.html`) with three co-located secti
 
 ## Git Workflow
 
-All changes should be committed and pushed to GitHub (`pad9153/tic-tac-toe`) after each meaningful change:
+**Commit and push to GitHub after every meaningful unit of work** — feature additions, bug fixes, refactors, and file additions all warrant their own commit. Never leave significant work uncommitted. This ensures the repository on `pad9153/tic-tac-toe` always reflects the latest working state and any point in history can be restored.
+
+Commit message conventions:
+- Use the imperative mood: "Add AI opponent" not "Added AI opponent"
+- First line is a short summary (≤72 chars); add a blank line + detail if needed
+- Be specific: "Fix win detection for diagonal moves" not "Fix bug"
 
 ```bash
 git add <files>
